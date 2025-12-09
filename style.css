@@ -1,0 +1,101 @@
+
+        /* starting hero section */
+        
+        .hero{
+        background-image: url("uchila.jpg");
+        border:5px solid rgb(242, 165, 219);
+        border-radius: 15px;
+        background-repeat: no-repeat;
+        background-size:100% 400px ;
+        padding:70px 0px 180px 0px;
+        text-align: center;
+        color:rgba(183, 55, 55, 0.83);
+        
+    }
+
+    #village{
+        background-color: rgb(243, 136, 166);
+        margin: 0px 680px 0px 680px ;
+    }
+
+    #village-dis{
+        background-color: rgb(243, 136, 166);
+        margin: 0px 300px 0px 300px ;
+    }
+    /* ending  hero section */
+
+    /* activity section start */
+    .activity{
+        background-color: rgb(222, 222, 244);
+        display:flex;
+        border:5px solid rgb(242, 165, 219);
+        border-radius: 15px;
+        margin:5px 0px 70px 0px;
+        padding:10px 10px 10px 10px;
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        
+                
+    }
+    
+     #top {
+    width: 100%;
+    color: rgb(177, 67, 67); 
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+} 
+
+      
+    #img1 ,#img2 ,#img3{
+        border:none;
+        border-radius: 100%;
+        width:100px;
+        height: 100px;
+        margin:0px auto 0px auto;
+                
+    }
+
+    .act1 ,.act2 ,.act3{
+        width:400px;
+        margin:0px auto 0px auto; 
+        color:rgb(177, 67, 67); 
+        
+        
+
+    }
+
+     /* activity section end  */
+
+     /* tour guide  section start  */
+     .guide{
+        background:linear-gradient(rgb(223, 146, 238),pink);
+        border:5px solid rgb(242, 165, 219);
+        border-radius: 5px;
+        display:flex;
+        flex-direction: row;
+        width:500px;
+        border-bottom: 10px solid rgb(225, 144, 221);
+        padding:10px 20px 10px 20px;
+        align-items: center;
+        justify-content: center;
+        margin:0px auto 0px auto;
+
+        
+     }
+     .tour_img {
+        border:none;
+        border-radius: 100%;
+        margin-right: 15px;
+       
+
+     }
+
+
+     /* tour guide  section end  */
+
+
